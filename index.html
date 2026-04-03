@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivero Olivos y Tunas</title>
+    <link rel="stylesheet" href="assets/style/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Vivero Olivos y Tunas</div>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#quienes-somos">Quiénes Somos</a></li>
+                <li><a href="#galeria-plantas">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <h1>Bienvenidos a nuestro Vivero</h1>
+            <p>Especialistas en el cultivo de Olivos y Tunas de alta calidad.</p>
+        </section>
+
+        <section id="quienes-somos">
+            <h2>Quiénes Somos</h2>
+            <p>Somos un vivero familiar dedicado a la producción y cuidado de olivos y diversas variedades de tunas, promoviendo la agricultura sustentable y el amor por la naturaleza.</p>
+        </section>
+
+        <section id="galeria">
+            <h2>Nuestra Galería</h2>
+            <div class="filtros">
+                <button class="btn-filtro" onclick="filtrarPlantas('todos')">Ver todas</button>
+                <button class="btn-filtro" onclick="filtrarPlantas('olivo')">Ver olivos</button>
+                <button class="btn-filtro" onclick="filtrarPlantas('tuna')">Ver tunas</button>
+            </div>
+            <div id="galeria-plantas">
+                <!-- Las plantas se cargarán dinámicamente con JS -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Vivero Olivos y Tunas. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

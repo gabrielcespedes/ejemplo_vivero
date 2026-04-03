@@ -1,0 +1,86 @@
+[
+    {
+        "id": 1,
+        "nombre": "Olivo Arbequina",
+        "tipo": "olivo",
+        "precio": 25.00,
+        "imagen": "https://picsum.photos/id/12/400/300"
+    },
+    {
+        "id": 2,
+        "nombre": "Olivo Picual",
+        "tipo": "olivo",
+        "precio": 22.50,
+        "imagen": "https://picsum.photos/id/13/400/300"
+    },
+    {
+        "id": 3,
+        "nombre": "Tuna Roja",
+        "tipo": "tuna",
+        "precio": 15.00,
+        "imagen": "https://picsum.photos/id/14/400/300"
+    },
+    {
+        "id": 4,
+        "nombre": "Tuna Amarilla",
+        "tipo": "tuna",
+        "precio": 14.50,
+        "imagen": "https://picsum.photos/id/15/400/300"
+    },
+    {
+        "id": 5,
+        "nombre": "Olivo Hojiblanca",
+        "tipo": "olivo",
+        "precio": 28.00,
+        "imagen": "https://picsum.photos/id/16/400/300"
+    },
+    {
+        "id": 6,
+        "nombre": "Tuna Blanca",
+        "tipo": "tuna",
+        "precio": 16.00,
+        "imagen": "https://picsum.photos/id/17/400/300"
+    },
+    {
+        "id": 7,
+        "nombre": "Olivo Cornicabra",
+        "tipo": "olivo",
+        "precio": 24.00,
+        "imagen": "https://picsum.photos/id/18/400/300"
+    },
+    {
+        "id": 8,
+        "nombre": "Tuna Púrpura",
+        "tipo": "tuna",
+        "precio": 18.00,
+        "imagen": "https://picsum.photos/id/19/400/300"
+    },
+    {
+        "id": 9,
+        "nombre": "Olivo Manzanilla",
+        "tipo": "olivo",
+        "precio": 26.50,
+        "imagen": "https://picsum.photos/id/20/400/300"
+    },
+    {
+        "id": 10,
+        "nombre": "Tuna Espada",
+        "tipo": "tuna",
+        "precio": 12.00,
+        "imagen": "https://picsum.photos/id/21/400/300"
+    },
+    {
+        "id": 11,
+        "nombre": "Olivo Gordal",
+        "tipo": "olivo",
+        "precio": 30.00,
+        "imagen": "https://picsum.photos/id/22/400/300"
+    },
+    {
+        "id": 12,
+        "nombre": "Tuna de Castilla",
+        "tipo": "tuna",
+        "precio": 13.50,
+        "imagen": "https://picsum.photos/id/23/400/300"
+    }
+]
